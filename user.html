@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="bosy">
+
+       <nav class="image-navbar">
+
+    <button class="img-btn" id="AlertButton">
+      <img src="images/pizza.png" alt="pizza">
+      <span>Pizza</span>
+    </button>
+    
+    <button class="img-btn" >
+      <img src="images/taco.png" alt="taco">
+      <span>Taco</span>
+    </button>
+
+    <button class="img-btn">
+        <img src="images/burger.png" alt="Burger">
+      <span>Burger</span>
+    </button>
+
+    <button class="img-btn" >
+        <a href="sandwich.html">
+            <img src="images/sandwich.png" alt="sandwich">
+        </a>
+      <span>Sandwich</span>
+    </button>
+
+    <button class="img-btn" >
+      <img src="images/chicken.png" alt="chicken">
+      <span>Chicken</span>
+    </button>
+
+    <button class="img-btn">
+      <a href="user.html">
+        <img src="images/account.png" alt="Account of User">
+      </a>
+      <span>User</span>
+    </button>
+  </nav>
+
+  <div class="login-container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <div class="input-group">
+                <label  for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+
+
+
+            <div class="extra-links">
+                <p><a href="#">Forgot Password?</a></p>
+                <p>Don't have an account? <a href="#">Sign Up</a></p>
+            </div>
+
+        </form>
+        <h1 id="message"></h1>
+    </div>
+
+
+
+        <script src="script.js" async defer></script>
+    </body>
+</html>
